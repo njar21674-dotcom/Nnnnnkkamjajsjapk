@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Smart Remote Pro</string>
+    <string name="app_tagline">Universal TV &amp; Satellite Control</string>
+    <string name="nav_remote">Remote</string>
+    <string name="nav_devices">Devices</string>
+    <string name="nav_satellite">Satellite</string>
+    <string name="nav_offline">Offline</string>
+    <string name="nav_settings">Settings</string>
+    <string name="action_update_all_channels">UPDATE ALL CHANNELS</string>
+    <string name="action_add_new_channel">ADD NEW CHANNEL</string>
+    <string name="action_scan_now">Start Scan</string>
+    <string name="action_test_connection">Test Connection</string>
+    <string name="error_no_ir_blaster">Infrared blaster hardware is not present on this device. Wi-Fi control is ready.</string>
+    <string name="error_no_wifi">Wi-Fi is not connected. Switch to Offline IR Mode or connect to your TV network.</string>
+</resources>

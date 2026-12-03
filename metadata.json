@@ -1,0 +1,6 @@
+{
+  "name": "Smart Remote Pro",
+  "description": "Universal TV remote control with IR blaster, Wi-Fi discovery, legacy LG webOS 2.0 support, offline IR database, and Satellite Channel Manager.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
